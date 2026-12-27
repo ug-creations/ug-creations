@@ -14,11 +14,11 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6ed
 <rect width="900" height="340" rx="14" fill="#0b1426"/>
 <text x="40" y="48" font-size="15" class="d">ug-creations:~$ whoami</text>
 <text x="40" y="104" font-size="48" font-weight="700">rajarajan</text>
-<text x="40" y="140" font-size="18">Full-stack developer. MERN, AI agents, home servers.</text>
+<text x="40" y="140" font-size="18">Full-stack developer. MERN and Linux.</text>
 <g font-size="15">
-<text x="40" y="182" class="l d" style="animation-delay:.5s">&gt; web apps ........ React, Node, Express, MongoDB</text>
-<text x="40" y="206" class="l d" style="animation-delay:1.1s">&gt; jarvis .......... local LLM + voice + system actions</text>
-<text x="40" y="230" class="l d" style="animation-delay:1.7s">&gt; solar rover ..... ESP32 → Flask → React</text>
+<text x="40" y="182" class="l d" style="animation-delay:.5s">&gt; frontend ........ React, Tailwind</text>
+<text x="40" y="206" class="l d" style="animation-delay:1.1s">&gt; backend ......... Node, Express, MongoDB</text>
+<text x="40" y="230" class="l d" style="animation-delay:1.7s">&gt; system .......... Linux, Git, Vercel</text>
 </g>
 <line x1="150" y1="286" x2="750" y2="286" stroke="#27395c" stroke-width="3"/>
 <line x1="150" y1="286" x2="750" y2="286" class="p"/>
