@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner.svg" width="100%" alt="Rajarajan: build, code, launch"></p>
+<p align="center"><img src=".banner.svg" width="100%" alt="Rajarajan: build, code, launch"></p>
 
 <p align="center">
   <a href="https://youtube.com/@UG_creations19"><img src="https://img.shields.io/badge/YouTube-watch_the_builds-ff0000?logo=youtube&logoColor=white" alt="YouTube"></a>
