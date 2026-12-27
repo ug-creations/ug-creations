@@ -1,7 +1,7 @@
 <p align="center"><img src="banner.svg" width="100%" alt="Rajarajan: build, code, launch"></p>
 
 <p align="center">
-  <a href="https://youtube.com/@UG_creations19"><img src="https://img.shields.io/badge/YouTube-watch_the_builds-ff0000?logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://youtube.com/@UG_creations19"><img src="https://img.shields.io/badge/YouTube-watch%20the%20builds-ff0000?logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://instagram.com/ug_creations.tech"><img src="https://img.shields.io/badge/Instagram-ug__creations.tech-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
