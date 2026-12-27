@@ -4,42 +4,44 @@
   <a href="https://instagram.com/ug_creations.tech"><img src="https://img.shields.io/badge/Instagram-ug__creations.tech-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-## I build digital products in public
+<h2 align="center">Full-stack websites, built in public</h2>
+<p align="center">From the React interface to the Express API and MongoDB database, developed and shipped with a Linux toolkit.</p>
 
-Web apps by day, and then the fun stuff: AI agents that run on my own machine, hardware that reports back, and home server experiments.
+<p align="center">
+  <img src="https://img.shields.io/badge/MongoDB-0b1426?style=for-the-badge&logo=mongodb&logoColor=5eead4" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Express.js-0b1426?style=for-the-badge&logo=express&logoColor=ffb547" alt="Express.js">
+  <img src="https://img.shields.io/badge/React-0b1426?style=for-the-badge&logo=react&logoColor=5eead4" alt="React">
+  <img src="https://img.shields.io/badge/Node.js-0b1426?style=for-the-badge&logo=nodedotjs&logoColor=ffb547" alt="Node.js">
+  <img src="https://img.shields.io/badge/Linux-0b1426?style=for-the-badge&logo=linux&logoColor=5eead4" alt="Linux">
+</p>
 
-## Things I've built
+<h2 align="center">Selected work</h2>
 
-### 🧠 Jarvis: a desktop agent that runs locally
-It talks back, opens apps, handles files and generates images, with wake-word voice control.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🌿 KalaiNaturals</h3>
+<p>Website for a natural products brand.</p>
+<a href="https://github.com/ug-creations/KalaiNaturals"><img src="https://img.shields.io/badge/View_code-ffb547?style=flat-square&logo=github&logoColor=black" alt="View code"></a>
+</td>
+<td width="50%" valign="top">
+<h3>📚 JEELibrary</h3>
+<p>Study resource library for JEE aspirants.</p>
+<a href="https://github.com/ug-creations/JEELibrary"><img src="https://img.shields.io/badge/View_code-5eead4?style=flat-square&logo=github&logoColor=black" alt="View code"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📝 CBSE Summary</h3>
+<p>Quick revision summaries for CBSE students.</p>
+<a href="https://github.com/ug-creations/cbse-summary"><img src="https://img.shields.io/badge/View_code-5eead4?style=flat-square&logo=github&logoColor=black" alt="View code"></a>
+</td>
+<td width="50%" valign="top">
+<h3>💼 Portfolio</h3>
+<p>My work and skills in one place.</p>
+<a href="https://github.com/ug-creations/portfolio"><img src="https://img.shields.io/badge/View_code-ffb547?style=flat-square&logo=github&logoColor=black" alt="View code"></a>
+</td>
+</tr>
+</table>
 
-`Python` `pywebview` `LM Studio` `Qwen 2.5` `Piper TTS` `Stable Diffusion Forge`
-
-### 🛰️ Solar Rover: a scout for places people shouldn't go first
-A prototype that sends obstacle, temperature and humidity data from hazardous areas, with plain-language status from a local model.
-
-```mermaid
-flowchart LR
-  A[ESP32 rover] -->|HTTP over WiFi| B[Flask server]
-  B --> C[React dashboard]
-  B --> D[Local Gemma]
-  D --> E[Status messages]
-  B -->|emergency| F[WhatsApp alert]
-```
-
-## On the web
-
-| | |
-|---|---|
-| [portfolio](https://github.com/ug-creations/portfolio) | [KalaiNaturals](https://github.com/ug-creations/KalaiNaturals) |
-| [JEELibrary](https://github.com/ug-creations/JEELibrary) | [cbse-summary](https://github.com/ug-creations/cbse-summary) |
-
-## Toolbox
-
-<p><img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js,tailwind,python,cpp,arduino,linux,git,vercel&perline=6" alt="React, Node.js, Express, MongoDB, JavaScript, Tailwind, Python, C++, Arduino, Linux, Git, Vercel"></p>
-
-## Next up
-
-- [ ] An all-in-one home assistant: coding, planning and reminders
-
-<p align="center"><b>build → code → launch</b></p>
+<h3 align="center">build → code → launch 🚀</h3>
